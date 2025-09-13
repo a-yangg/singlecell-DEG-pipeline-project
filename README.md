@@ -1,0 +1,11 @@
+The `scripts` directory contains the following scripts:
+- `parse_settings.sh`
+- `pipeline.sh`
+- `trim.sh`
+- `fastqc.sh` 
+- `align.sh`
+- `samtobam.sh`
+- `sortbam.sh` 
+- `merge_sort.sh`
+- `velocyto.sh`
+- `4220_scVelo_analysis.ipnyb`
